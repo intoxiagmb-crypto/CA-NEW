@@ -1,0 +1,30 @@
+@keyframes section-arrive {
+  from {
+    opacity: 0.65;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.reveal-on-scroll.is-revealed {
+  animation: section-arrive 550ms ease-out both;
+}
+.nav-services > button svg,
+.partner-details > button svg {
+  transition: transform 180ms ease;
+}
+.nav-services > button[aria-expanded="true"] svg,
+.partner-details > button[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}

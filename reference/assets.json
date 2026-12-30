@@ -1,0 +1,58 @@
+[
+  {
+    "source": "https://vvkglobal.com/images/ca-logo-no-circle.png",
+    "local": "assets/logo/ca-logo-no-circle.png",
+    "bytes": 235909,
+    "permission": "User confirmed ownership or reuse permission in this conversation.",
+    "substituted": false
+  },
+  {
+    "source": "https://vvkglobal.com/images/desk.jpg",
+    "local": "assets/images/desk.jpg",
+    "bytes": 105275,
+    "permission": "User confirmed ownership or reuse permission in this conversation.",
+    "substituted": false
+  },
+  {
+    "source": "https://vvkglobal.com/images/financial-documents.jpg",
+    "local": "assets/images/financial-documents.jpg",
+    "bytes": 176934,
+    "permission": "User confirmed ownership or reuse permission in this conversation.",
+    "substituted": false
+  },
+  {
+    "source": "https://vvkglobal.com/images/accounting-review.jpg",
+    "local": "assets/images/accounting-review.jpg",
+    "bytes": 168636,
+    "permission": "User confirmed ownership or reuse permission in this conversation.",
+    "substituted": false
+  },
+  {
+    "source": "https://vvkglobal.com/images/vikash-closeup.jpg",
+    "local": "assets/team/vikash-closeup.jpg",
+    "bytes": 32283,
+    "permission": "User confirmed ownership or reuse permission in this conversation.",
+    "substituted": false
+  },
+  {
+    "source": "https://vvkglobal.com/images/veer-enhanced.png",
+    "local": "assets/team/veer-enhanced.png",
+    "bytes": 1477202,
+    "permission": "User confirmed ownership or reuse permission in this conversation.",
+    "substituted": false
+  },
+  {
+    "source": "https://vvkglobal.com/images/kapil-portrait.jpg",
+    "local": "assets/team/kapil-portrait.jpg",
+    "bytes": 89274,
+    "permission": "User confirmed ownership or reuse permission in this conversation.",
+    "substituted": false
+  },
+  {
+    "source": "https://vvkglobal.com/images/whatsapp.svg",
+    "local": "assets/icons/whatsapp.svg",
+    "bytes": 1231,
+    "permission": "User confirmed ownership or reuse permission in this conversation.",
+    "substituted": false
+  }
+]

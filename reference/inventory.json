@@ -1,0 +1,3284 @@
+[
+  {
+    "route": "/",
+    "status": 200,
+    "title": "VVK & Associates | Chartered Accountants in Noida",
+    "headings": [
+      "Clarity incompliance.Confidencein growth.",
+      "Your ambitions.Our shared focus.",
+      "For every stage.For what’s next.",
+      "Your business.A clearer way forward.",
+      "Startup Advisory",
+      "Taxation",
+      "Audit & Assurance",
+      "International Bookkeeping",
+      "Virtual CFO",
+      "Business Incorporation",
+      "Good advice startswith understanding.",
+      "Professional expertise",
+      "Connected financial support",
+      "Personalised client advisory",
+      "Integrity at every step",
+      "Three partners.One shared commitment.",
+      "CA Vikash Kumar",
+      "CA Veer Singh",
+      "CA Kapil Arora",
+      "A clear process.A lasting partnership.",
+      "Understand",
+      "Assess & plan",
+      "Execute & support",
+      "Stay connected",
+      "Ideas worthunderstanding.",
+      "A clearer picture starts with a better month-end.",
+      "Before you incorporate, ask these questions.",
+      "An organised approach to audit preparation.",
+      "Navigate financial complexity.Move forward with confidence.",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/consultation",
+      "/services/virtual-cfo",
+      "#about",
+      "/about",
+      "/consultation",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "/contact",
+      "/about",
+      "/team",
+      "/team/vikash-kumar",
+      "/team/vikash-kumar",
+      "/team/vikash-kumar",
+      "/team/veer-singh",
+      "/team/veer-singh",
+      "/team/veer-singh",
+      "/team/kapil-arora",
+      "/team/kapil-arora",
+      "/team/kapil-arora",
+      "/insights",
+      "/insights/building-a-better-month-end",
+      "/insights/building-a-better-month-end",
+      "/insights/building-a-better-month-end",
+      "/insights/before-you-incorporate",
+      "/insights/before-you-incorporate",
+      "/insights/before-you-incorporate",
+      "/insights/preparing-for-an-audit",
+      "/insights/preparing-for-an-audit",
+      "/insights/preparing-for-an-audit",
+      "/consultation",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/desk.jpg",
+        "alt": "Illustrative business advisory discussion over financial documents"
+      },
+      {
+        "src": "/images/financial-documents.jpg",
+        "alt": "Financial records reviewed with a calculator and laptop"
+      },
+      {
+        "src": "/images/accounting-review.jpg",
+        "alt": "An accountant checking documents with a calculator"
+      },
+      {
+        "src": "/images/accounting-review.jpg",
+        "alt": "Illustrative accounting review with documents and calculator"
+      },
+      {
+        "src": "/images/accounting-review.jpg",
+        "alt": "Accounting documents, calculator and organised financial records"
+      },
+      {
+        "src": "/images/vikash-closeup.jpg",
+        "alt": "CA Vikash Kumar"
+      },
+      {
+        "src": "/images/veer-enhanced.png",
+        "alt": "CA Veer Singh"
+      },
+      {
+        "src": "/images/kapil-portrait.jpg",
+        "alt": "CA Kapil Arora"
+      },
+      {
+        "src": "/images/desk.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/images/accounting-review.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/images/financial-documents.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "SELECT",
+        "text": "Find the right serviceStartup AdvisoryTaxationAudit & AssuranceInternational BookkeepingVirtual CFOBusiness Incorporation",
+        "type": "select-one",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": "Explore selected service"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "START WITH CLARITYBuild.",
+        "type": "submit",
+        "name": "",
+        "class": "panel-activate",
+        "aria": "Explore Build. A strong beginning."
+      },
+      {
+        "tag": "BUTTON",
+        "text": "PLAN FOR WHAT’S NEXTGrow.",
+        "type": "submit",
+        "name": "",
+        "class": "panel-activate",
+        "aria": "Explore Grow. With a clearer perspective."
+      },
+      {
+        "tag": "BUTTON",
+        "text": "STAY ONE STEP AHEADThrive.",
+        "type": "submit",
+        "name": "",
+        "class": "panel-activate",
+        "aria": "Explore Thrive. Confidence in every detail."
+      },
+      {
+        "tag": "BUTTON",
+        "text": "All services06",
+        "type": "submit",
+        "name": "",
+        "class": "selected",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Build02",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Comply02",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Manage02",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": "Back to top"
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 6748,
+        "header": 112,
+        "h1": "73.44px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 6806,
+        "header": 112,
+        "h1": "69.666px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 7508,
+        "header": 90,
+        "h1": "51px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 11164,
+        "header": 78,
+        "h1": "59px"
+      }
+    ]
+  },
+  {
+    "route": "/about",
+    "status": 200,
+    "title": "About Our Firm | VVK & Associates",
+    "headings": [
+      "A personal approach.A professional commitment.",
+      "Built aroundyour business.",
+      "Make complexitymore understandable.",
+      "Build relationshipsthat look ahead.",
+      "The principles behindevery conversation.",
+      "Integrity",
+      "Care",
+      "Clarity",
+      "Perspective",
+      "Complementary expertise.A shared approach.",
+      "CA Vikash Kumar",
+      "CA Veer Singh",
+      "CA Kapil Arora",
+      "A clear process.A lasting partnership.",
+      "Understand",
+      "Assess & plan",
+      "Execute & support",
+      "Stay connected",
+      "Navigate financial complexity.Move forward with confidence.",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/",
+      "/team/vikash-kumar",
+      "/team/vikash-kumar",
+      "/team/vikash-kumar",
+      "/team/veer-singh",
+      "/team/veer-singh",
+      "/team/veer-singh",
+      "/team/kapil-arora",
+      "/team/kapil-arora",
+      "/team/kapil-arora",
+      "/consultation",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/accounting-review.jpg",
+        "alt": "Professional reviewing organised accounting records"
+      },
+      {
+        "src": "/images/vikash-closeup.jpg",
+        "alt": "CA Vikash Kumar"
+      },
+      {
+        "src": "/images/veer-enhanced.png",
+        "alt": "CA Veer Singh"
+      },
+      {
+        "src": "/images/kapil-portrait.jpg",
+        "alt": "CA Kapil Arora"
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 4784,
+        "header": 112,
+        "h1": "64px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 4825,
+        "header": 112,
+        "h1": "64px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 5066,
+        "header": 90,
+        "h1": "54px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 6419,
+        "header": 78,
+        "h1": "44px"
+      }
+    ]
+  },
+  {
+    "route": "/team",
+    "status": 200,
+    "title": "Our Partners | VVK & Associates",
+    "headings": [
+      "People you can talk to.Perspective you can build on.",
+      "CA Vikash Kumar",
+      "CA Veer Singh",
+      "CA Kapil Arora",
+      "Navigate financial complexity.Move forward with confidence.",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/",
+      "/team/vikash-kumar",
+      "/team/vikash-kumar",
+      "/team/veer-singh",
+      "/team/veer-singh",
+      "/team/kapil-arora",
+      "/team/kapil-arora",
+      "/consultation",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/vikash-closeup.jpg",
+        "alt": "CA Vikash Kumar"
+      },
+      {
+        "src": "/images/veer-enhanced.png",
+        "alt": "CA Veer Singh"
+      },
+      {
+        "src": "/images/kapil-portrait.jpg",
+        "alt": "CA Kapil Arora"
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Read more ",
+        "type": "submit",
+        "name": "",
+        "class": "text-link",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Read more ",
+        "type": "submit",
+        "name": "",
+        "class": "text-link",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Read more ",
+        "type": "submit",
+        "name": "",
+        "class": "text-link",
+        "aria": null
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 2323,
+        "header": 112,
+        "h1": "64px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 2323,
+        "header": 112,
+        "h1": "64px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 2626,
+        "header": 90,
+        "h1": "54px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 3517,
+        "header": 78,
+        "h1": "44px"
+      }
+    ]
+  },
+  {
+    "route": "/insights",
+    "status": 200,
+    "title": "Insights & Blogs | VVK & Associates",
+    "headings": [
+      "A thoughtful perspective.A little more clarity.",
+      "A clearer picture starts with a better month-end.",
+      "Before you incorporate, ask these questions.",
+      "An organised approach to audit preparation.",
+      "Navigate financial complexity.Move forward with confidence.",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/",
+      "/insights/building-a-better-month-end",
+      "/insights/building-a-better-month-end",
+      "/insights/building-a-better-month-end",
+      "/insights/before-you-incorporate",
+      "/insights/before-you-incorporate",
+      "/insights/before-you-incorporate",
+      "/insights/preparing-for-an-audit",
+      "/insights/preparing-for-an-audit",
+      "/insights/preparing-for-an-audit",
+      "/consultation",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/desk.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/images/accounting-review.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/images/financial-documents.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "All insights",
+        "type": "submit",
+        "name": "",
+        "class": "selected",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Bookkeeping",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Business",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Audit",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "INPUT",
+        "text": "",
+        "type": "text",
+        "name": "",
+        "placeholder": "Search insights…",
+        "class": "",
+        "aria": null
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 2172,
+        "header": 112,
+        "h1": "64px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 2172,
+        "header": 112,
+        "h1": "64px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 2517,
+        "header": 90,
+        "h1": "54px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 4044,
+        "header": 78,
+        "h1": "44px"
+      }
+    ]
+  },
+  {
+    "route": "/contact",
+    "status": 200,
+    "title": "Contact Us | VVK & Associates",
+    "headings": [
+      "Good conversations.Clearer possibilities.",
+      "We’re a callor a message away.",
+      "Tell us how we can help.",
+      "Closer toyour business.",
+      "Noida",
+      "Gurugram",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/",
+      "tel:+918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://wa.me/918929295155",
+      "/privacy",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "https://www.google.com/maps/search/?api=1&query=Tower+B4+Spaze+IT+Park+Sector+49+Gurugram",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "INPUT",
+        "text": "",
+        "type": "text",
+        "name": "name",
+        "placeholder": "Your full name",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "INPUT",
+        "text": "",
+        "type": "email",
+        "name": "email",
+        "placeholder": "you@company.com",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "INPUT",
+        "text": "",
+        "type": "tel",
+        "name": "phone",
+        "placeholder": "+91",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "SELECT",
+        "text": "Select a serviceStartup Advisory ServicesDirect, International & Indirect TaxationAudit & AssuranceInternational BookkeepingVirtual CFO ServicesBusiness IncorporationGeneral consul",
+        "type": "select-one",
+        "name": "service",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "text": "",
+        "type": "textarea",
+        "name": "message",
+        "placeholder": "Tell us a little about your requirements. Please do not include sensitive financial documents.",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "INPUT",
+        "text": "",
+        "type": "text",
+        "name": "website",
+        "placeholder": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "INPUT",
+        "text": "",
+        "type": "checkbox",
+        "name": "consent",
+        "placeholder": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Send enquiry ",
+        "type": "submit",
+        "name": "",
+        "class": "button",
+        "aria": null
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 2665,
+        "header": 112,
+        "h1": "64px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 2661,
+        "header": 112,
+        "h1": "64px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 2972,
+        "header": 90,
+        "h1": "54px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 4357,
+        "header": 78,
+        "h1": "44px"
+      }
+    ]
+  },
+  {
+    "route": "/consultation",
+    "status": 200,
+    "title": "Request a Consultation | VVK & Associates",
+    "headings": [
+      "Your next step startswith a conversation.",
+      "We’re a callor a message away.",
+      "Let’s start a conversation.",
+      "Closer toyour business.",
+      "Noida",
+      "Gurugram",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/",
+      "tel:+918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://wa.me/918929295155",
+      "/privacy",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "https://www.google.com/maps/search/?api=1&query=Tower+B4+Spaze+IT+Park+Sector+49+Gurugram",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "INPUT",
+        "text": "",
+        "type": "text",
+        "name": "name",
+        "placeholder": "Your full name",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "INPUT",
+        "text": "",
+        "type": "email",
+        "name": "email",
+        "placeholder": "you@company.com",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "INPUT",
+        "text": "",
+        "type": "tel",
+        "name": "phone",
+        "placeholder": "+91",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "SELECT",
+        "text": "Select a serviceStartup Advisory ServicesDirect, International & Indirect TaxationAudit & AssuranceInternational BookkeepingVirtual CFO ServicesBusiness IncorporationGeneral consul",
+        "type": "select-one",
+        "name": "service",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "text": "",
+        "type": "textarea",
+        "name": "message",
+        "placeholder": "Tell us a little about your requirements. Please do not include sensitive financial documents.",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "INPUT",
+        "text": "",
+        "type": "text",
+        "name": "website",
+        "placeholder": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "INPUT",
+        "text": "",
+        "type": "checkbox",
+        "name": "consent",
+        "placeholder": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Request a consultation ",
+        "type": "submit",
+        "name": "",
+        "class": "button",
+        "aria": null
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 2665,
+        "header": 112,
+        "h1": "64px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 2661,
+        "header": 112,
+        "h1": "64px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 2972,
+        "header": 90,
+        "h1": "54px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 4357,
+        "header": 78,
+        "h1": "44px"
+      }
+    ]
+  },
+  {
+    "route": "/services/virtual-cfo",
+    "status": 200,
+    "title": "Virtual CFO Services | VVK & Associates",
+    "headings": [
+      "Virtual CFO Services",
+      "Clarity in the details.Confidence in your decisions.",
+      "How we can help",
+      "Financial planning and performance monitoring",
+      "Cash flow management",
+      "Budgeting and forecasting",
+      "Financial reporting and MIS",
+      "Strategic financial advisory",
+      "Business finance decision support",
+      "What this meansfor your business",
+      "A clear process.A lasting partnership.",
+      "Understand",
+      "Assess & plan",
+      "Execute & support",
+      "Stay connected",
+      "A little moreunderstanding.",
+      "You may also need",
+      "Startup Advisory",
+      "Taxation",
+      "Audit & Assurance",
+      "Navigate financial complexity.Move forward with confidence.",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/",
+      "/services",
+      "/consultation",
+      "/contact",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/consultation",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/financial-documents.jpg",
+        "alt": "Illustrative financial document review and advisory work"
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "active",
+        "aria": null
+      },
+      {
+        "tag": "DETAILS",
+        "text": "Is this suitable for a smaller business?+The reporting frequency and scope can be adapted to the size and complexity of your business. We begin by understanding the decisions you n",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "DETAILS",
+        "text": "Will you replace our internal finance team?+The engagement may complement your existing team or provide defined outsourced support. Responsibilities, approvals and reporting lines ",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "DETAILS",
+        "text": "What happens after I get in touch?+We discuss your requirements and available records, consider the relevant professional requirements and agree the scope and terms before commenci",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": "Back to top"
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 3574,
+        "header": 112,
+        "h1": "57px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 3619,
+        "header": 112,
+        "h1": "57px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 3872,
+        "header": 90,
+        "h1": "44px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 5669,
+        "header": 78,
+        "h1": "47px"
+      }
+    ]
+  },
+  {
+    "route": "/services/startup-advisory",
+    "status": 200,
+    "title": "Startup Advisory Services | VVK & Associates",
+    "headings": [
+      "Startup Advisory Services",
+      "Clarity in the details.Confidence in your decisions.",
+      "How we can help",
+      "Business structure and incorporation guidance",
+      "Financial planning and business models",
+      "Startup compliance mapping",
+      "Funding preparation and financial documentation",
+      "Cash flow planning and financial analysis",
+      "Ongoing business financial advice",
+      "What this meansfor your business",
+      "A clear process.A lasting partnership.",
+      "Understand",
+      "Assess & plan",
+      "Execute & support",
+      "Stay connected",
+      "A little moreunderstanding.",
+      "You may also need",
+      "Taxation",
+      "Audit & Assurance",
+      "International Bookkeeping",
+      "Navigate financial complexity.Move forward with confidence.",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/",
+      "/services",
+      "/consultation",
+      "/contact",
+      "/contact",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/consultation",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/accounting-review.jpg",
+        "alt": "Illustrative financial document review and advisory work"
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "active",
+        "aria": null
+      },
+      {
+        "tag": "DETAILS",
+        "text": "Can you help before my business is incorporated?+Yes. An initial discussion can cover your proposed activities, ownership structure, financial requirements and the factors relevant",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "DETAILS",
+        "text": "Do you arrange or guarantee funding?+Funding preparation focuses on financial information and readiness. Funding decisions remain with investors and lenders; no funding outcome is ",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "DETAILS",
+        "text": "What happens after I get in touch?+We discuss your requirements and available records, consider the relevant professional requirements and agree the scope and terms before commenci",
+        "name": "",
+        "class": "",
+        "aria": null
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 3598,
+        "header": 112,
+        "h1": "57px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 3643,
+        "header": 112,
+        "h1": "57px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 3857,
+        "header": 90,
+        "h1": "44px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 5712,
+        "header": 78,
+        "h1": "47px"
+      }
+    ]
+  },
+  {
+    "route": "/services/taxation",
+    "status": 200,
+    "title": "Direct, International & Indirect Taxation | VVK & Associates",
+    "headings": [
+      "Direct, International & Indirect Taxation",
+      "Clarity in the details.Confidence in your decisions.",
+      "How we can help",
+      "Income Tax and corporate tax compliance",
+      "GST registration, returns and advisory",
+      "International taxation and transaction review",
+      "Tax planning and documentation",
+      "TDS and TCS compliance",
+      "Income Tax and GST assessment, appellate and litigation support",
+      "What this meansfor your business",
+      "A clear process.A lasting partnership.",
+      "Understand",
+      "Assess & plan",
+      "Execute & support",
+      "Stay connected",
+      "A little moreunderstanding.",
+      "You may also need",
+      "Startup Advisory",
+      "Audit & Assurance",
+      "International Bookkeeping",
+      "Navigate financial complexity.Move forward with confidence.",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/",
+      "/services",
+      "/consultation",
+      "/contact",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/consultation",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/desk.jpg",
+        "alt": "Illustrative financial document review and advisory work"
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "active",
+        "aria": null
+      },
+      {
+        "tag": "DETAILS",
+        "text": "Can you assist with a tax notice?+We can review the notice, supporting records and procedural position to agree an appropriate scope of assistance. Share the notice date and respon",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "DETAILS",
+        "text": "Can you advise on cross-border transactions?+We review the nature of the transaction, relevant jurisdictions and available documentation before confirming the scope of internationa",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "DETAILS",
+        "text": "What happens after I get in touch?+We discuss your requirements and available records, consider the relevant professional requirements and agree the scope and terms before commenci",
+        "name": "",
+        "class": "",
+        "aria": null
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 3598,
+        "header": 112,
+        "h1": "57px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 3619,
+        "header": 112,
+        "h1": "57px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 3956,
+        "header": 90,
+        "h1": "44px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 5790,
+        "header": 78,
+        "h1": "47px"
+      }
+    ]
+  },
+  {
+    "route": "/services/audit-assurance",
+    "status": 200,
+    "title": "Audit & Assurance | VVK & Associates",
+    "headings": [
+      "Audit & Assurance",
+      "Clarity in the details.Confidence in your decisions.",
+      "How we can help",
+      "Statutory audit",
+      "Internal audit and control reviews",
+      "Tax audit",
+      "Stock and inventory verification",
+      "Financial statement assurance",
+      "Process review and risk-focused audit advisory",
+      "What this meansfor your business",
+      "A clear process.A lasting partnership.",
+      "Understand",
+      "Assess & plan",
+      "Execute & support",
+      "Stay connected",
+      "A little moreunderstanding.",
+      "You may also need",
+      "Startup Advisory",
+      "Taxation",
+      "International Bookkeeping",
+      "Navigate financial complexity.Move forward with confidence.",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/",
+      "/services",
+      "/consultation",
+      "/contact",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/international-bookkeeping",
+      "/consultation",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/desk.jpg",
+        "alt": "Illustrative financial document review and advisory work"
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "active",
+        "aria": null
+      },
+      {
+        "tag": "DETAILS",
+        "text": "How is the audit scope decided?+Scope depends on the applicable requirements, the type of engagement and the entity. Independence, eligibility and engagement terms are considered b",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "DETAILS",
+        "text": "What should we prepare for an audit?+Typically, financial statements, ledgers, reconciliations, supporting schedules, key agreements and prior reports. We provide an engagement-spe",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "DETAILS",
+        "text": "What happens after I get in touch?+We discuss your requirements and available records, consider the relevant professional requirements and agree the scope and terms before commenci",
+        "name": "",
+        "class": "",
+        "aria": null
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 3594,
+        "header": 112,
+        "h1": "57px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 3619,
+        "header": 112,
+        "h1": "57px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 3870,
+        "header": 90,
+        "h1": "44px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 5655,
+        "header": 78,
+        "h1": "47px"
+      }
+    ]
+  },
+  {
+    "route": "/services/international-bookkeeping",
+    "status": 200,
+    "title": "International Bookkeeping | VVK & Associates",
+    "headings": [
+      "International Bookkeeping",
+      "Clarity in the details.Confidence in your decisions.",
+      "How we can help",
+      "Accounting and ledger management",
+      "Bank and balance reconciliations",
+      "Receivables and payables tracking",
+      "Financial statement preparation",
+      "Monthly reporting and management information",
+      "Outsourced accounting support",
+      "What this meansfor your business",
+      "A clear process.A lasting partnership.",
+      "Understand",
+      "Assess & plan",
+      "Execute & support",
+      "Stay connected",
+      "A little moreunderstanding.",
+      "You may also need",
+      "Startup Advisory",
+      "Taxation",
+      "Audit & Assurance",
+      "Navigate financial complexity.Move forward with confidence.",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/",
+      "/services",
+      "/consultation",
+      "/contact",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/consultation",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/financial-documents.jpg",
+        "alt": "Illustrative financial document review and advisory work"
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "active",
+        "aria": null
+      },
+      {
+        "tag": "DETAILS",
+        "text": "Can you work with our existing accounting process?+We first review your record format, reporting needs and access arrangements. The tools and handover process are agreed before wor",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "DETAILS",
+        "text": "Does bookkeeping include overseas statutory advice?+The engagement defines the jurisdiction and scope. Any need for local statutory expertise is discussed separately; bookkeeping d",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "DETAILS",
+        "text": "What happens after I get in touch?+We discuss your requirements and available records, consider the relevant professional requirements and agree the scope and terms before commenci",
+        "name": "",
+        "class": "",
+        "aria": null
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 3598,
+        "header": 112,
+        "h1": "57px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 3619,
+        "header": 112,
+        "h1": "57px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 3899,
+        "header": 90,
+        "h1": "44px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 5733,
+        "header": 78,
+        "h1": "47px"
+      }
+    ]
+  },
+  {
+    "route": "/services/business-incorporation",
+    "status": 200,
+    "title": "Business Incorporation | VVK & Associates",
+    "headings": [
+      "Business Incorporation",
+      "Clarity in the details.Confidence in your decisions.",
+      "How we can help",
+      "Private Limited Company incorporation",
+      "Limited Liability Partnership incorporation",
+      "Business structure consultation",
+      "HUF-related advisory and assistance",
+      "Initial registration documentation",
+      "Applicable post-incorporation compliance guidance",
+      "What this meansfor your business",
+      "A clear process.A lasting partnership.",
+      "Understand",
+      "Assess & plan",
+      "Execute & support",
+      "Stay connected",
+      "A little moreunderstanding.",
+      "You may also need",
+      "Startup Advisory",
+      "Taxation",
+      "Audit & Assurance",
+      "Navigate financial complexity.Move forward with confidence.",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/",
+      "/services",
+      "/consultation",
+      "/contact",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/consultation",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/accounting-review.jpg",
+        "alt": "Illustrative financial document review and advisory work"
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "active",
+        "aria": null
+      },
+      {
+        "tag": "DETAILS",
+        "text": "Should I choose an LLP or a private limited company?+The answer depends on ownership, funding plans, governance and other facts. We discuss these factors rather than treating one s",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "DETAILS",
+        "text": "Can you guarantee a registration date?+No. Timelines depend on complete documentation, applicable procedures and authority processing. We explain the steps and provide updates duri",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "DETAILS",
+        "text": "What happens after I get in touch?+We discuss your requirements and available records, consider the relevant professional requirements and agree the scope and terms before commenci",
+        "name": "",
+        "class": "",
+        "aria": null
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 3598,
+        "header": 112,
+        "h1": "57px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 3619,
+        "header": 112,
+        "h1": "57px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 3909,
+        "header": 90,
+        "h1": "44px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 5767,
+        "header": 78,
+        "h1": "47px"
+      }
+    ]
+  },
+  {
+    "route": "/team/vikash-kumar",
+    "status": 200,
+    "title": "CA Vikash Kumar | VVK & Associates",
+    "headings": [
+      "CA Vikash Kumar",
+      "GST & Income Tax litigation, audit and assurance",
+      "Navigate financial complexity.Move forward with confidence.",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/team",
+      "/consultation",
+      "/consultation",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/vikash-closeup.jpg",
+        "alt": "CA Vikash Kumar"
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 2108,
+        "header": 112,
+        "h1": "53px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 2108,
+        "header": 112,
+        "h1": "53px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 2588,
+        "header": 90,
+        "h1": "40px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 3583,
+        "header": 78,
+        "h1": "43px"
+      }
+    ]
+  },
+  {
+    "route": "/team/veer-singh",
+    "status": 200,
+    "title": "CA Veer Singh | VVK & Associates",
+    "headings": [
+      "CA Veer Singh",
+      "Accounting & financial management",
+      "Navigate financial complexity.Move forward with confidence.",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/team",
+      "/consultation",
+      "/consultation",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/veer-enhanced.png",
+        "alt": "CA Veer Singh"
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1822,
+        "header": 112,
+        "h1": "53px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 1792,
+        "header": 112,
+        "h1": "53px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 1993,
+        "header": 90,
+        "h1": "40px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 2942,
+        "header": 78,
+        "h1": "43px"
+      }
+    ]
+  },
+  {
+    "route": "/team/kapil-arora",
+    "status": 200,
+    "title": "CA Kapil Arora | VVK & Associates",
+    "headings": [
+      "CA Kapil Arora",
+      "Taxation & corporate advisory",
+      "Navigate financial complexity.Move forward with confidence.",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/team",
+      "/consultation",
+      "/consultation",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/kapil-portrait.jpg",
+        "alt": "CA Kapil Arora"
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1849,
+        "header": 112,
+        "h1": "53px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 1849,
+        "header": 112,
+        "h1": "53px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 2161,
+        "header": 90,
+        "h1": "40px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 3099,
+        "header": 78,
+        "h1": "43px"
+      }
+    ]
+  },
+  {
+    "route": "/insights/building-a-better-month-end",
+    "status": 200,
+    "title": "A clearer picture starts with a better month-end. | VVK & Associates",
+    "headings": [
+      "A clearer picture starts with a better month-end.",
+      "Bring your records together",
+      "Reconcile before you report",
+      "Read the numbers in context",
+      "Keep the process proportionate",
+      "Continue exploring.",
+      "Before you incorporate, ask these questions.",
+      "An organised approach to audit preparation.",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/insights",
+      "/consultation",
+      "/insights",
+      "/insights/before-you-incorporate",
+      "/insights/before-you-incorporate",
+      "/insights/before-you-incorporate",
+      "/insights/preparing-for-an-audit",
+      "/insights/preparing-for-an-audit",
+      "/insights/preparing-for-an-audit",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/desk.jpg",
+        "alt": "Illustrative image accompanying the article"
+      },
+      {
+        "src": "/images/accounting-review.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/images/financial-documents.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 3399,
+        "header": 112,
+        "h1": "62px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 3397,
+        "header": 112,
+        "h1": "62px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 3556,
+        "header": 90,
+        "h1": "49px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 4861,
+        "header": 78,
+        "h1": "44px"
+      }
+    ]
+  },
+  {
+    "route": "/insights/before-you-incorporate",
+    "status": 200,
+    "title": "Before you incorporate, ask these questions. | VVK & Associates",
+    "headings": [
+      "Before you incorporate, ask these questions.",
+      "Who will own and manage the business?",
+      "How will the business be financed?",
+      "What will the business actually do?",
+      "What happens after registration?",
+      "Continue exploring.",
+      "A clearer picture starts with a better month-end.",
+      "An organised approach to audit preparation.",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/insights",
+      "/consultation",
+      "/insights",
+      "/insights/building-a-better-month-end",
+      "/insights/building-a-better-month-end",
+      "/insights/building-a-better-month-end",
+      "/insights/preparing-for-an-audit",
+      "/insights/preparing-for-an-audit",
+      "/insights/preparing-for-an-audit",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/accounting-review.jpg",
+        "alt": "Illustrative image accompanying the article"
+      },
+      {
+        "src": "/images/desk.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/images/financial-documents.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": "Back to top"
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 3368,
+        "header": 112,
+        "h1": "62px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 3365,
+        "header": 112,
+        "h1": "62px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 3525,
+        "header": 90,
+        "h1": "49px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 4864,
+        "header": 78,
+        "h1": "44px"
+      }
+    ]
+  },
+  {
+    "route": "/insights/preparing-for-an-audit",
+    "status": 200,
+    "title": "An organised approach to audit preparation. | VVK & Associates",
+    "headings": [
+      "An organised approach to audit preparation.",
+      "Agree the information request",
+      "Prepare supporting schedules",
+      "Explain changes early",
+      "Track open questions",
+      "Continue exploring.",
+      "A clearer picture starts with a better month-end.",
+      "Before you incorporate, ask these questions.",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/insights",
+      "/consultation",
+      "/insights",
+      "/insights/building-a-better-month-end",
+      "/insights/building-a-better-month-end",
+      "/insights/building-a-better-month-end",
+      "/insights/before-you-incorporate",
+      "/insights/before-you-incorporate",
+      "/insights/before-you-incorporate",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/financial-documents.jpg",
+        "alt": "Illustrative image accompanying the article"
+      },
+      {
+        "src": "/images/desk.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/images/accounting-review.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 3399,
+        "header": 112,
+        "h1": "62px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 3397,
+        "header": 112,
+        "h1": "62px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 3556,
+        "header": 90,
+        "h1": "49px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 4802,
+        "header": 78,
+        "h1": "44px"
+      }
+    ]
+  },
+  {
+    "route": "/privacy",
+    "status": 200,
+    "title": "Privacy Policy | VVK & Associates",
+    "headings": [
+      "Your information.Handled with care.",
+      "Information you share",
+      "How enquiries are handled",
+      "Access and retention",
+      "Cookies and third-party services",
+      "Your choices",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/",
+      "mailto:vvkindia23@gmail.com",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 2302,
+        "header": 112,
+        "h1": "64px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 2302,
+        "header": 112,
+        "h1": "64px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 2450,
+        "header": 90,
+        "h1": "54px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 3409,
+        "header": 78,
+        "h1": "44px"
+      }
+    ]
+  },
+  {
+    "route": "/terms",
+    "status": 200,
+    "title": "Terms of Use | VVK & Associates",
+    "headings": [
+      "A clear understanding.Before we begin.",
+      "General information",
+      "Professional engagements",
+      "Content and links",
+      "Intellectual property",
+      "Contact",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/",
+      "mailto:vvkindia23@gmail.com",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 2183,
+        "header": 112,
+        "h1": "64px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 2183,
+        "header": 112,
+        "h1": "64px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 2331,
+        "header": 90,
+        "h1": "54px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 3140,
+        "header": 78,
+        "h1": "44px"
+      }
+    ]
+  },
+  {
+    "route": "/services",
+    "status": 200,
+    "title": "Our Professional Services | VVK & Associates",
+    "headings": [
+      "Your next chapter.Our professional perspective.",
+      "Your business.A clearer way forward.",
+      "Startup Advisory",
+      "Taxation",
+      "Audit & Assurance",
+      "International Bookkeeping",
+      "Virtual CFO",
+      "Business Incorporation",
+      "A clear process.A lasting partnership.",
+      "Understand",
+      "Assess & plan",
+      "Execute & support",
+      "Stay connected",
+      "Navigate financial complexity.Move forward with confidence.",
+      "Explore",
+      "Our expertise",
+      "Let’s connect"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/consultation",
+      "/",
+      "/consultation",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "/contact",
+      "/consultation",
+      "/",
+      "/consultation",
+      "/about",
+      "/team",
+      "/insights",
+      "/contact",
+      "/services/startup-advisory",
+      "/services/taxation",
+      "/services/audit-assurance",
+      "/services/international-bookkeeping",
+      "/services/virtual-cfo",
+      "/services/business-incorporation",
+      "tel:+918929295155",
+      "https://wa.me/918929295155",
+      "mailto:vvkindia23@gmail.com",
+      "https://www.google.com/maps/search/?api=1&query=C-21+Sector+6+Noida+201301",
+      "/privacy",
+      "/terms",
+      "/privacy#cookies",
+      "https://wa.me/918929295155"
+    ],
+    "images": [
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/accounting-review.jpg",
+        "alt": "Accounting documents, calculator and organised financial records"
+      },
+      {
+        "src": "/images/ca-logo-no-circle.png",
+        "alt": "CA logo"
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      },
+      {
+        "src": "/images/whatsapp.svg",
+        "alt": ""
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "text": "",
+        "type": "submit",
+        "name": "",
+        "class": "menu-toggle",
+        "aria": "Open navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Our Services ",
+        "type": "submit",
+        "name": "",
+        "class": "active",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "All services06",
+        "type": "submit",
+        "name": "",
+        "class": "selected",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Build02",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Comply02",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Manage02",
+        "type": "submit",
+        "name": "",
+        "class": "",
+        "aria": null
+      }
+    ],
+    "sizes": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 3095,
+        "header": 112,
+        "h1": "64px"
+      },
+      {
+        "width": 1366,
+        "scrollWidth": 1366,
+        "height": 3118,
+        "header": 112,
+        "h1": "64px"
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "height": 3713,
+        "header": 90,
+        "h1": "54px"
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 5253,
+        "header": 78,
+        "h1": "44px"
+      }
+    ]
+  }
+]

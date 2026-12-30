@@ -1,0 +1,708 @@
+{
+  "captured": "2026-12-30T05:51:21.689Z",
+  "threshold": 0.15,
+  "browser": "159.0.8154.113",
+  "errors": [],
+  "results": [
+    {
+      "route": "/",
+      "file": "index.html",
+      "width": 1440,
+      "referenceHeight": 6748,
+      "localHeight": 6748,
+      "pixelDifferencePercent": 0.005
+    },
+    {
+      "route": "/",
+      "file": "index.html",
+      "width": 1366,
+      "referenceHeight": 6806,
+      "localHeight": 6806,
+      "pixelDifferencePercent": 0.0052
+    },
+    {
+      "route": "/",
+      "file": "index.html",
+      "width": 768,
+      "referenceHeight": 7508,
+      "localHeight": 7508,
+      "pixelDifferencePercent": 0.0085
+    },
+    {
+      "route": "/",
+      "file": "index.html",
+      "width": 390,
+      "referenceHeight": 11164,
+      "localHeight": 11164,
+      "pixelDifferencePercent": 0.0116
+    },
+    {
+      "route": "/about",
+      "file": "about.html",
+      "width": 1440,
+      "referenceHeight": 4784,
+      "localHeight": 4784,
+      "pixelDifferencePercent": 0.0025
+    },
+    {
+      "route": "/about",
+      "file": "about.html",
+      "width": 1366,
+      "referenceHeight": 4825,
+      "localHeight": 4825,
+      "pixelDifferencePercent": 0.0023
+    },
+    {
+      "route": "/about",
+      "file": "about.html",
+      "width": 768,
+      "referenceHeight": 5066,
+      "localHeight": 5066,
+      "pixelDifferencePercent": 0.0003
+    },
+    {
+      "route": "/about",
+      "file": "about.html",
+      "width": 390,
+      "referenceHeight": 6419,
+      "localHeight": 6419,
+      "pixelDifferencePercent": 0.001
+    },
+    {
+      "route": "/team",
+      "file": "team.html",
+      "width": 1440,
+      "referenceHeight": 2323,
+      "localHeight": 2323,
+      "pixelDifferencePercent": 0.0053
+    },
+    {
+      "route": "/team",
+      "file": "team.html",
+      "width": 1366,
+      "referenceHeight": 2323,
+      "localHeight": 2323,
+      "pixelDifferencePercent": 0.0048
+    },
+    {
+      "route": "/team",
+      "file": "team.html",
+      "width": 768,
+      "referenceHeight": 2626,
+      "localHeight": 2626,
+      "pixelDifferencePercent": 0.0006
+    },
+    {
+      "route": "/team",
+      "file": "team.html",
+      "width": 390,
+      "referenceHeight": 3517,
+      "localHeight": 3517,
+      "pixelDifferencePercent": 0.0009
+    },
+    {
+      "route": "/insights",
+      "file": "insights/index.html",
+      "width": 1440,
+      "referenceHeight": 2172,
+      "localHeight": 2172,
+      "pixelDifferencePercent": 0.0062
+    },
+    {
+      "route": "/insights",
+      "file": "insights/index.html",
+      "width": 1366,
+      "referenceHeight": 2172,
+      "localHeight": 2172,
+      "pixelDifferencePercent": 0.0056
+    },
+    {
+      "route": "/insights",
+      "file": "insights/index.html",
+      "width": 768,
+      "referenceHeight": 2517,
+      "localHeight": 2517,
+      "pixelDifferencePercent": 0.0007
+    },
+    {
+      "route": "/insights",
+      "file": "insights/index.html",
+      "width": 390,
+      "referenceHeight": 4044,
+      "localHeight": 4044,
+      "pixelDifferencePercent": 0.0008
+    },
+    {
+      "route": "/services/virtual-cfo",
+      "file": "services/virtual-cfo.html",
+      "width": 1440,
+      "referenceHeight": 3574,
+      "localHeight": 3574,
+      "pixelDifferencePercent": 0.0058
+    },
+    {
+      "route": "/services/virtual-cfo",
+      "file": "services/virtual-cfo.html",
+      "width": 1366,
+      "referenceHeight": 3619,
+      "localHeight": 3619,
+      "pixelDifferencePercent": 0.0062
+    },
+    {
+      "route": "/services/virtual-cfo",
+      "file": "services/virtual-cfo.html",
+      "width": 768,
+      "referenceHeight": 3872,
+      "localHeight": 3872,
+      "pixelDifferencePercent": 0.0018
+    },
+    {
+      "route": "/services/virtual-cfo",
+      "file": "services/virtual-cfo.html",
+      "width": 390,
+      "referenceHeight": 5669,
+      "localHeight": 5669,
+      "pixelDifferencePercent": 0.0041
+    },
+    {
+      "route": "/services/startup-advisory",
+      "file": "services/startup-advisory.html",
+      "width": 1440,
+      "referenceHeight": 3598,
+      "localHeight": 3598,
+      "pixelDifferencePercent": 0.0065
+    },
+    {
+      "route": "/services/startup-advisory",
+      "file": "services/startup-advisory.html",
+      "width": 1366,
+      "referenceHeight": 3643,
+      "localHeight": 3643,
+      "pixelDifferencePercent": 0.0056
+    },
+    {
+      "route": "/services/startup-advisory",
+      "file": "services/startup-advisory.html",
+      "width": 768,
+      "referenceHeight": 3857,
+      "localHeight": 3857,
+      "pixelDifferencePercent": 0.0027
+    },
+    {
+      "route": "/services/startup-advisory",
+      "file": "services/startup-advisory.html",
+      "width": 390,
+      "referenceHeight": 5712,
+      "localHeight": 5712,
+      "pixelDifferencePercent": 0.008
+    },
+    {
+      "route": "/services/taxation",
+      "file": "services/taxation.html",
+      "width": 1440,
+      "referenceHeight": 3598,
+      "localHeight": 3598,
+      "pixelDifferencePercent": 0.0055
+    },
+    {
+      "route": "/services/taxation",
+      "file": "services/taxation.html",
+      "width": 1366,
+      "referenceHeight": 3619,
+      "localHeight": 3619,
+      "pixelDifferencePercent": 0.006
+    },
+    {
+      "route": "/services/taxation",
+      "file": "services/taxation.html",
+      "width": 768,
+      "referenceHeight": 3956,
+      "localHeight": 3956,
+      "pixelDifferencePercent": 0.0032
+    },
+    {
+      "route": "/services/taxation",
+      "file": "services/taxation.html",
+      "width": 390,
+      "referenceHeight": 5790,
+      "localHeight": 5790,
+      "pixelDifferencePercent": 0.0054
+    },
+    {
+      "route": "/services/audit-assurance",
+      "file": "services/audit-assurance.html",
+      "width": 1440,
+      "referenceHeight": 3594,
+      "localHeight": 3594,
+      "pixelDifferencePercent": 0.0046
+    },
+    {
+      "route": "/services/audit-assurance",
+      "file": "services/audit-assurance.html",
+      "width": 1366,
+      "referenceHeight": 3619,
+      "localHeight": 3619,
+      "pixelDifferencePercent": 0.005
+    },
+    {
+      "route": "/services/audit-assurance",
+      "file": "services/audit-assurance.html",
+      "width": 768,
+      "referenceHeight": 3870,
+      "localHeight": 3870,
+      "pixelDifferencePercent": 0.0035
+    },
+    {
+      "route": "/services/audit-assurance",
+      "file": "services/audit-assurance.html",
+      "width": 390,
+      "referenceHeight": 5655,
+      "localHeight": 5655,
+      "pixelDifferencePercent": 0.0038
+    },
+    {
+      "route": "/services/international-bookkeeping",
+      "file": "services/international-bookkeeping.html",
+      "width": 1440,
+      "referenceHeight": 3598,
+      "localHeight": 3598,
+      "pixelDifferencePercent": 0.0054
+    },
+    {
+      "route": "/services/international-bookkeeping",
+      "file": "services/international-bookkeeping.html",
+      "width": 1366,
+      "referenceHeight": 3619,
+      "localHeight": 3619,
+      "pixelDifferencePercent": 0.0057
+    },
+    {
+      "route": "/services/international-bookkeeping",
+      "file": "services/international-bookkeeping.html",
+      "width": 768,
+      "referenceHeight": 3899,
+      "localHeight": 3899,
+      "pixelDifferencePercent": 0.0019
+    },
+    {
+      "route": "/services/international-bookkeeping",
+      "file": "services/international-bookkeeping.html",
+      "width": 390,
+      "referenceHeight": 5733,
+      "localHeight": 5733,
+      "pixelDifferencePercent": 0.0042
+    },
+    {
+      "route": "/services/business-incorporation",
+      "file": "services/business-incorporation.html",
+      "width": 1440,
+      "referenceHeight": 3598,
+      "localHeight": 3598,
+      "pixelDifferencePercent": 0.0059
+    },
+    {
+      "route": "/services/business-incorporation",
+      "file": "services/business-incorporation.html",
+      "width": 1366,
+      "referenceHeight": 3619,
+      "localHeight": 3619,
+      "pixelDifferencePercent": 0.0054
+    },
+    {
+      "route": "/services/business-incorporation",
+      "file": "services/business-incorporation.html",
+      "width": 768,
+      "referenceHeight": 3909,
+      "localHeight": 3909,
+      "pixelDifferencePercent": 0.0024
+    },
+    {
+      "route": "/services/business-incorporation",
+      "file": "services/business-incorporation.html",
+      "width": 390,
+      "referenceHeight": 5767,
+      "localHeight": 5767,
+      "pixelDifferencePercent": 0.0039
+    },
+    {
+      "route": "/team/vikash-kumar",
+      "file": "team/vikash-kumar.html",
+      "width": 1440,
+      "referenceHeight": 2108,
+      "localHeight": 2108,
+      "pixelDifferencePercent": 0.0059
+    },
+    {
+      "route": "/team/vikash-kumar",
+      "file": "team/vikash-kumar.html",
+      "width": 1366,
+      "referenceHeight": 2108,
+      "localHeight": 2108,
+      "pixelDifferencePercent": 0.0053
+    },
+    {
+      "route": "/team/vikash-kumar",
+      "file": "team/vikash-kumar.html",
+      "width": 768,
+      "referenceHeight": 2588,
+      "localHeight": 2588,
+      "pixelDifferencePercent": 0.0006
+    },
+    {
+      "route": "/team/vikash-kumar",
+      "file": "team/vikash-kumar.html",
+      "width": 390,
+      "referenceHeight": 3583,
+      "localHeight": 3583,
+      "pixelDifferencePercent": 0.0009
+    },
+    {
+      "route": "/team/veer-singh",
+      "file": "team/veer-singh.html",
+      "width": 1440,
+      "referenceHeight": 1822,
+      "localHeight": 1822,
+      "pixelDifferencePercent": 0.0068
+    },
+    {
+      "route": "/team/veer-singh",
+      "file": "team/veer-singh.html",
+      "width": 1366,
+      "referenceHeight": 1792,
+      "localHeight": 1792,
+      "pixelDifferencePercent": 0.0063
+    },
+    {
+      "route": "/team/veer-singh",
+      "file": "team/veer-singh.html",
+      "width": 768,
+      "referenceHeight": 1993,
+      "localHeight": 1993,
+      "pixelDifferencePercent": 0.0008
+    },
+    {
+      "route": "/team/veer-singh",
+      "file": "team/veer-singh.html",
+      "width": 390,
+      "referenceHeight": 2942,
+      "localHeight": 2942,
+      "pixelDifferencePercent": 0.0011
+    },
+    {
+      "route": "/team/kapil-arora",
+      "file": "team/kapil-arora.html",
+      "width": 1440,
+      "referenceHeight": 1849,
+      "localHeight": 1849,
+      "pixelDifferencePercent": 0.0067
+    },
+    {
+      "route": "/team/kapil-arora",
+      "file": "team/kapil-arora.html",
+      "width": 1366,
+      "referenceHeight": 1849,
+      "localHeight": 1849,
+      "pixelDifferencePercent": 0.0061
+    },
+    {
+      "route": "/team/kapil-arora",
+      "file": "team/kapil-arora.html",
+      "width": 768,
+      "referenceHeight": 2161,
+      "localHeight": 2161,
+      "pixelDifferencePercent": 0.0007
+    },
+    {
+      "route": "/team/kapil-arora",
+      "file": "team/kapil-arora.html",
+      "width": 390,
+      "referenceHeight": 3099,
+      "localHeight": 3099,
+      "pixelDifferencePercent": 0.0011
+    },
+    {
+      "route": "/insights/building-a-better-month-end",
+      "file": "insights/articles/building-a-better-month-end.html",
+      "width": 1440,
+      "referenceHeight": 3399,
+      "localHeight": 3399,
+      "pixelDifferencePercent": 0.004
+    },
+    {
+      "route": "/insights/building-a-better-month-end",
+      "file": "insights/articles/building-a-better-month-end.html",
+      "width": 1366,
+      "referenceHeight": 3397,
+      "localHeight": 3397,
+      "pixelDifferencePercent": 0.0036
+    },
+    {
+      "route": "/insights/building-a-better-month-end",
+      "file": "insights/articles/building-a-better-month-end.html",
+      "width": 768,
+      "referenceHeight": 3556,
+      "localHeight": 3556,
+      "pixelDifferencePercent": 0.0005
+    },
+    {
+      "route": "/insights/building-a-better-month-end",
+      "file": "insights/articles/building-a-better-month-end.html",
+      "width": 390,
+      "referenceHeight": 4861,
+      "localHeight": 4861,
+      "pixelDifferencePercent": 0.0007
+    },
+    {
+      "route": "/insights/before-you-incorporate",
+      "file": "insights/articles/before-you-incorporate.html",
+      "width": 1440,
+      "referenceHeight": 3368,
+      "localHeight": 3368,
+      "pixelDifferencePercent": 0.004
+    },
+    {
+      "route": "/insights/before-you-incorporate",
+      "file": "insights/articles/before-you-incorporate.html",
+      "width": 1366,
+      "referenceHeight": 3365,
+      "localHeight": 3365,
+      "pixelDifferencePercent": 0.0036
+    },
+    {
+      "route": "/insights/before-you-incorporate",
+      "file": "insights/articles/before-you-incorporate.html",
+      "width": 768,
+      "referenceHeight": 3525,
+      "localHeight": 3525,
+      "pixelDifferencePercent": 0.0005
+    },
+    {
+      "route": "/insights/before-you-incorporate",
+      "file": "insights/articles/before-you-incorporate.html",
+      "width": 390,
+      "referenceHeight": 4864,
+      "localHeight": 4864,
+      "pixelDifferencePercent": 0.0007
+    },
+    {
+      "route": "/insights/preparing-for-an-audit",
+      "file": "insights/articles/preparing-for-an-audit.html",
+      "width": 1440,
+      "referenceHeight": 3399,
+      "localHeight": 3399,
+      "pixelDifferencePercent": 0.004
+    },
+    {
+      "route": "/insights/preparing-for-an-audit",
+      "file": "insights/articles/preparing-for-an-audit.html",
+      "width": 1366,
+      "referenceHeight": 3397,
+      "localHeight": 3397,
+      "pixelDifferencePercent": 0.0036
+    },
+    {
+      "route": "/insights/preparing-for-an-audit",
+      "file": "insights/articles/preparing-for-an-audit.html",
+      "width": 768,
+      "referenceHeight": 3556,
+      "localHeight": 3556,
+      "pixelDifferencePercent": 0.0005
+    },
+    {
+      "route": "/insights/preparing-for-an-audit",
+      "file": "insights/articles/preparing-for-an-audit.html",
+      "width": 390,
+      "referenceHeight": 4802,
+      "localHeight": 4802,
+      "pixelDifferencePercent": 0.0007
+    },
+    {
+      "route": "/privacy",
+      "file": "legal/privacy-policy.html",
+      "width": 1440,
+      "referenceHeight": 2302,
+      "localHeight": 2302,
+      "pixelDifferencePercent": 0.3506
+    },
+    {
+      "route": "/privacy",
+      "file": "legal/privacy-policy.html",
+      "width": 1366,
+      "referenceHeight": 2302,
+      "localHeight": 2302,
+      "pixelDifferencePercent": 0.3693
+    },
+    {
+      "route": "/privacy",
+      "file": "legal/privacy-policy.html",
+      "width": 768,
+      "referenceHeight": 2450,
+      "localHeight": 2450,
+      "pixelDifferencePercent": 0.6124
+    },
+    {
+      "route": "/privacy",
+      "file": "legal/privacy-policy.html",
+      "width": 390,
+      "referenceHeight": 3409,
+      "localHeight": 3349,
+      "pixelDifferencePercent": 6.1642
+    },
+    {
+      "route": "/terms",
+      "file": "legal/terms-of-use.html",
+      "width": 1440,
+      "referenceHeight": 2183,
+      "localHeight": 2183,
+      "pixelDifferencePercent": 0.0024
+    },
+    {
+      "route": "/terms",
+      "file": "legal/terms-of-use.html",
+      "width": 1366,
+      "referenceHeight": 2183,
+      "localHeight": 2183,
+      "pixelDifferencePercent": 0.0022
+    },
+    {
+      "route": "/terms",
+      "file": "legal/terms-of-use.html",
+      "width": 768,
+      "referenceHeight": 2331,
+      "localHeight": 2331,
+      "pixelDifferencePercent": 0.0007
+    },
+    {
+      "route": "/terms",
+      "file": "legal/terms-of-use.html",
+      "width": 390,
+      "referenceHeight": 3140,
+      "localHeight": 3140,
+      "pixelDifferencePercent": 0.0011
+    },
+    {
+      "route": "/services",
+      "file": "services/index.html",
+      "width": 1440,
+      "referenceHeight": 3095,
+      "localHeight": 3095,
+      "pixelDifferencePercent": 0.0044
+    },
+    {
+      "route": "/services",
+      "file": "services/index.html",
+      "width": 1366,
+      "referenceHeight": 3118,
+      "localHeight": 3118,
+      "pixelDifferencePercent": 0.0044
+    },
+    {
+      "route": "/services",
+      "file": "services/index.html",
+      "width": 768,
+      "referenceHeight": 3713,
+      "localHeight": 3713,
+      "pixelDifferencePercent": 0.0004
+    },
+    {
+      "route": "/services",
+      "file": "services/index.html",
+      "width": 390,
+      "referenceHeight": 5253,
+      "localHeight": 5253,
+      "pixelDifferencePercent": 0.0012
+    },
+    {
+      "route": "/cookie-information",
+      "file": "legal/cookie-information.html",
+      "width": 1440,
+      "reference": "No separate page on the reference site",
+      "screenshot": "screenshots/cookie-information-1440.png"
+    },
+    {
+      "route": "/cookie-information",
+      "file": "legal/cookie-information.html",
+      "width": 1366,
+      "reference": "No separate page on the reference site",
+      "screenshot": "screenshots/cookie-information-1366.png"
+    },
+    {
+      "route": "/cookie-information",
+      "file": "legal/cookie-information.html",
+      "width": 768,
+      "reference": "No separate page on the reference site",
+      "screenshot": "screenshots/cookie-information-768.png"
+    },
+    {
+      "route": "/cookie-information",
+      "file": "legal/cookie-information.html",
+      "width": 390,
+      "reference": "No separate page on the reference site",
+      "screenshot": "screenshots/cookie-information-390.png"
+    },
+    {
+      "route": "/contact",
+      "file": "contact.html",
+      "width": 1440,
+      "referenceHeight": 2665,
+      "localHeight": 2665,
+      "pixelDifferencePercent": 0.0407
+    },
+    {
+      "route": "/contact",
+      "file": "contact.html",
+      "width": 1366,
+      "referenceHeight": 2661,
+      "localHeight": 2661,
+      "pixelDifferencePercent": 0.0427
+    },
+    {
+      "route": "/contact",
+      "file": "contact.html",
+      "width": 768,
+      "referenceHeight": 2972,
+      "localHeight": 2972,
+      "pixelDifferencePercent": 0.0611
+    },
+    {
+      "route": "/contact",
+      "file": "contact.html",
+      "width": 390,
+      "referenceHeight": 4357,
+      "localHeight": 4357,
+      "pixelDifferencePercent": 0.0799
+    },
+    {
+      "route": "/consultation",
+      "file": "consultation.html",
+      "width": 1440,
+      "referenceHeight": 2665,
+      "localHeight": 2665,
+      "pixelDifferencePercent": 0.0383
+    },
+    {
+      "route": "/consultation",
+      "file": "consultation.html",
+      "width": 1366,
+      "referenceHeight": 2661,
+      "localHeight": 2661,
+      "pixelDifferencePercent": 0.0399
+    },
+    {
+      "route": "/consultation",
+      "file": "consultation.html",
+      "width": 768,
+      "referenceHeight": 2972,
+      "localHeight": 2972,
+      "pixelDifferencePercent": 0.0611
+    },
+    {
+      "route": "/consultation",
+      "file": "consultation.html",
+      "width": 390,
+      "referenceHeight": 4357,
+      "localHeight": 4357,
+      "pixelDifferencePercent": 0.0799
+    }
+  ]
+}

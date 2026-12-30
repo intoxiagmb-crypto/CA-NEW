@@ -1,0 +1,125 @@
+/* Shared tokens and small static-site additions. Reference breakpoints stay in
+   style.css in their original cascade order to preserve visual fidelity. */
+:root {
+  --primary-color: #082653;
+  --secondary-color: #ff6b00;
+  --background-color: #ffffff;
+  --text-color: #202b3d;
+  --muted-color: #465365;
+  --accent-color: #b74600;
+  --container-width: 90.8%;
+}
+[hidden] {
+  display: none !important;
+}
+.navigation-open {
+  overflow: hidden;
+}
+.field-error {
+  display: block;
+  color: #a32720;
+  font-size: 12px;
+  line-height: 1.5;
+  margin-top: 6px;
+}
+[aria-invalid="true"] {
+  border-color: #a32720 !important;
+}
+.consent {
+  flex-wrap: wrap;
+}
+.consent > span {
+  flex: 1;
+  min-width: 0;
+}
+.consent .field-error {
+  flex-basis: 100%;
+}
+.form-status:not(:empty) {
+  margin-top: 22px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--blue-soft);
+}
+.form-status strong {
+  color: var(--navy);
+}
+.form-status p {
+  margin-top: 8px;
+  font-size: 13px;
+}
+.form-handoff {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+.cookie-notice {
+  position: fixed;
+  z-index: 45;
+  bottom: 22px;
+  left: 22px;
+  width: min(520px, calc(100% - 96px));
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--orange);
+  border-radius: 9px;
+  box-shadow: 0 8px 35px #08265322;
+  background: #fff;
+}
+.cookie-notice strong {
+  color: var(--navy);
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 400;
+}
+.cookie-notice p {
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.cookie-notice a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.cookie-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+.cookie-actions .button {
+  padding: 9px 16px;
+}
+.empty-state .button {
+  margin-top: 18px;
+}
+.partner-details [id^="bio-"] p {
+  margin-top: 14px;
+}
+.partner-details [id^="bio-"] .text-link {
+  margin: 14px 0;
+}
+@media (max-width: 640px) {
+  .cookie-notice {
+    left: 12px;
+    bottom: 12px;
+    width: calc(100% - 76px);
+    padding: 16px;
+  }
+  .cookie-notice strong {
+    font-size: 19px;
+  }
+  .cookie-actions {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .cookie-actions .button {
+    padding: 8px 12px;
+    font-size: 11px;
+  }
+  .form-handoff {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

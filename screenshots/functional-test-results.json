@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-30T05:50:20.934Z",
+  "status": "passed",
+  "pages": [
+    {
+      "file": "index.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "about.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "team.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "insights/index.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "contact.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "consultation.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "services/virtual-cfo.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "services/startup-advisory.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "services/taxation.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "services/audit-assurance.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "services/international-bookkeeping.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "services/business-incorporation.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "team/vikash-kumar.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "team/veer-singh.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "team/kapil-arora.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "insights/articles/building-a-better-month-end.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "insights/articles/before-you-incorporate.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "insights/articles/preparing-for-an-audit.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "legal/privacy-policy.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "legal/terms-of-use.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "services/index.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    },
+    {
+      "file": "legal/cookie-information.html",
+      "widths": [
+        1440,
+        1366,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "images": "pass",
+      "metadata": "pass",
+      "console": "pass"
+    }
+  ],
+  "internalLinks": 34,
+  "checks": [
+    "Every internal link resolves, including fragment targets",
+    "Desktop services dropdown, keyboard opening and Escape",
+    "Mobile menu, nested services, Escape and focus restoration",
+    "Hero panels and service selector navigate correctly",
+    "Expertise categories filter all six services",
+    "All six service FAQ sections expand and collapse",
+    "All three partner biographies expand and collapse",
+    "Insight categories, combined search, empty state and reset",
+    "contact.html: required fields, invalid email/phone, consent and honest handoff",
+    "consultation.html: required fields, invalid email/phone, consent and honest handoff",
+    "Service enquiry CTA preselects the correct form option",
+    "Back-to-top button returns to the page heading",
+    "Cookie preference persists, can be reset, and works on mobile"
+  ],
+  "consoleErrors": [],
+  "httpFailures": []
+}

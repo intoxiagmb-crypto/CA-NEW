@@ -1,0 +1,602 @@
+[
+  {
+    "route": "/",
+    "file": "index.html",
+    "width": 1440,
+    "reference": {
+      "height": 6748,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": [],
+      "boxes": [
+        {
+          "s": ".header",
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 112,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": "h1",
+          "x": 66.234375,
+          "y": 201.59375,
+          "w": 358.15625,
+          "h": 299.625,
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "73.44px"
+        },
+        {
+          "s": ".hero-panels",
+          "x": 576.15625,
+          "y": 136,
+          "w": 797.59375,
+          "h": 660,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".about-preview",
+          "x": 0,
+          "y": 876,
+          "w": 1440,
+          "h": 644.1875,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".expertise-grid",
+          "x": 462.03125,
+          "y": 1874.375,
+          "w": 911.734375,
+          "h": 838.28125,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".team-grid",
+          "x": 66.234375,
+          "y": 3588.234375,
+          "w": 1307.53125,
+          "h": 637.921875,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".footer",
+          "x": 0,
+          "y": 6164.59375,
+          "w": 1440,
+          "h": 583.359375,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        }
+      ]
+    },
+    "local": {
+      "height": 6748,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": [],
+      "boxes": [
+        {
+          "s": ".header",
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 112,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": "h1",
+          "x": 66.234375,
+          "y": 201.59375,
+          "w": 358.15625,
+          "h": 299.625,
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "73.44px"
+        },
+        {
+          "s": ".hero-panels",
+          "x": 576.15625,
+          "y": 136,
+          "w": 797.59375,
+          "h": 660,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".about-preview",
+          "x": 0,
+          "y": 876,
+          "w": 1440,
+          "h": 644.1875,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".expertise-grid",
+          "x": 462.03125,
+          "y": 1874.375,
+          "w": 911.734375,
+          "h": 838.28125,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".team-grid",
+          "x": 66.234375,
+          "y": 3588.234375,
+          "w": 1307.53125,
+          "h": 637.921875,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".footer",
+          "x": 0,
+          "y": 6164.59375,
+          "w": 1440,
+          "h": 583.359375,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        }
+      ]
+    },
+    "pixelDifferencePercent": 0.005,
+    "errors": [],
+    "bad": []
+  },
+  {
+    "route": "/",
+    "file": "index.html",
+    "width": 1366,
+    "reference": {
+      "height": 6806,
+      "width": 1366,
+      "scrollWidth": 1366,
+      "images": [],
+      "boxes": [
+        {
+          "s": ".header",
+          "x": 0,
+          "y": 0,
+          "w": 1366,
+          "h": 112,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": "h1",
+          "x": 62.828125,
+          "y": 201.59375,
+          "w": 338.03125,
+          "h": 284.25,
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "69.666px"
+        },
+        {
+          "s": ".hero-panels",
+          "x": 546.546875,
+          "y": 136,
+          "w": 756.609375,
+          "h": 660,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".about-preview",
+          "x": 0,
+          "y": 876,
+          "w": 1366,
+          "h": 639.375,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".expertise-grid",
+          "x": 439.09375,
+          "y": 1864.75,
+          "w": 864.078125,
+          "h": 838.28125,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".team-grid",
+          "x": 62.828125,
+          "y": 3600.046875,
+          "w": 1240.34375,
+          "h": 665.921875,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".footer",
+          "x": 0,
+          "y": 6222.78125,
+          "w": 1366,
+          "h": 583.359375,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        }
+      ]
+    },
+    "local": {
+      "height": 6806,
+      "width": 1366,
+      "scrollWidth": 1366,
+      "images": [],
+      "boxes": [
+        {
+          "s": ".header",
+          "x": 0,
+          "y": 0,
+          "w": 1366,
+          "h": 112,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": "h1",
+          "x": 62.828125,
+          "y": 201.59375,
+          "w": 338.03125,
+          "h": 284.25,
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "69.666px"
+        },
+        {
+          "s": ".hero-panels",
+          "x": 546.546875,
+          "y": 136,
+          "w": 756.609375,
+          "h": 660,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".about-preview",
+          "x": 0,
+          "y": 876,
+          "w": 1366,
+          "h": 639.375,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".expertise-grid",
+          "x": 439.09375,
+          "y": 1864.75,
+          "w": 864.078125,
+          "h": 838.28125,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".team-grid",
+          "x": 62.828125,
+          "y": 3600.046875,
+          "w": 1240.34375,
+          "h": 665.921875,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".footer",
+          "x": 0,
+          "y": 6222.78125,
+          "w": 1366,
+          "h": 583.359375,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        }
+      ]
+    },
+    "pixelDifferencePercent": 0.0052,
+    "errors": [],
+    "bad": []
+  },
+  {
+    "route": "/",
+    "file": "index.html",
+    "width": 768,
+    "reference": {
+      "height": 7508,
+      "width": 768,
+      "scrollWidth": 768,
+      "images": [],
+      "boxes": [
+        {
+          "s": ".header",
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 90,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": "h1",
+          "x": 35.3125,
+          "y": 176.390625,
+          "w": 249.640625,
+          "h": 208.0625,
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "51px"
+        },
+        {
+          "s": ".hero-panels",
+          "x": 328.203125,
+          "y": 114,
+          "w": 404.46875,
+          "h": 650,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".about-preview",
+          "x": 0,
+          "y": 844,
+          "w": 768,
+          "h": 635.0625,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".expertise-grid",
+          "x": 35.3125,
+          "y": 2227.125,
+          "w": 697.375,
+          "h": 860.8125,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".team-grid",
+          "x": 35.3125,
+          "y": 4023.390625,
+          "w": 697.375,
+          "h": 675.875,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".footer",
+          "x": 0,
+          "y": 6732.28125,
+          "w": 768,
+          "h": 775.296875,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        }
+      ]
+    },
+    "local": {
+      "height": 7508,
+      "width": 768,
+      "scrollWidth": 768,
+      "images": [],
+      "boxes": [
+        {
+          "s": ".header",
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 90,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": "h1",
+          "x": 35.3125,
+          "y": 176.390625,
+          "w": 249.640625,
+          "h": 208.0625,
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "51px"
+        },
+        {
+          "s": ".hero-panels",
+          "x": 328.203125,
+          "y": 114,
+          "w": 404.46875,
+          "h": 650,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".about-preview",
+          "x": 0,
+          "y": 844,
+          "w": 768,
+          "h": 635.0625,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".expertise-grid",
+          "x": 35.3125,
+          "y": 2227.125,
+          "w": 697.375,
+          "h": 860.8125,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".team-grid",
+          "x": 35.3125,
+          "y": 4023.390625,
+          "w": 697.375,
+          "h": 675.875,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".footer",
+          "x": 0,
+          "y": 6732.28125,
+          "w": 768,
+          "h": 775.296875,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        }
+      ]
+    },
+    "pixelDifferencePercent": 0.0085,
+    "errors": [],
+    "bad": []
+  },
+  {
+    "route": "/",
+    "file": "index.html",
+    "width": 390,
+    "reference": {
+      "height": 11164,
+      "width": 390,
+      "scrollWidth": 390,
+      "images": [],
+      "boxes": [
+        {
+          "s": ".header",
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 78,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": "h1",
+          "x": 23.390625,
+          "y": 141,
+          "w": 343.21875,
+          "h": 240.6875,
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "59px"
+        },
+        {
+          "s": ".hero-panels",
+          "x": 23.390625,
+          "y": 675.0625,
+          "w": 343.21875,
+          "h": 390,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".about-preview",
+          "x": 0,
+          "y": 1136.0625,
+          "w": 390,
+          "h": 894.171875,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".expertise-grid",
+          "x": 23.390625,
+          "y": 2766.703125,
+          "w": 343.21875,
+          "h": 1702.75,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".team-grid",
+          "x": 23.390625,
+          "y": 5701.625,
+          "w": 343.21875,
+          "h": 948.6875,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".footer",
+          "x": 0,
+          "y": 9862.015625,
+          "w": 390,
+          "h": 1301.65625,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        }
+      ]
+    },
+    "local": {
+      "height": 11164,
+      "width": 390,
+      "scrollWidth": 390,
+      "images": [],
+      "boxes": [
+        {
+          "s": ".header",
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 78,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": "h1",
+          "x": 23.390625,
+          "y": 141,
+          "w": 343.21875,
+          "h": 240.6875,
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "59px"
+        },
+        {
+          "s": ".hero-panels",
+          "x": 23.390625,
+          "y": 675.0625,
+          "w": 343.21875,
+          "h": 390,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".about-preview",
+          "x": 0,
+          "y": 1136.0625,
+          "w": 390,
+          "h": 894.171875,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".expertise-grid",
+          "x": 23.390625,
+          "y": 2766.703125,
+          "w": 343.21875,
+          "h": 1702.75,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".team-grid",
+          "x": 23.390625,
+          "y": 5701.625,
+          "w": 343.21875,
+          "h": 948.6875,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        },
+        {
+          "s": ".footer",
+          "x": 0,
+          "y": 9862.015625,
+          "w": 390,
+          "h": 1301.65625,
+          "font": "\"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px"
+        }
+      ]
+    },
+    "pixelDifferencePercent": 0.0116,
+    "errors": [],
+    "bad": []
+  }
+]

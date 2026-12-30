@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>http://localhost:8000/index.html</loc></url>
+  <url><loc>http://localhost:8000/about.html</loc></url>
+  <url><loc>http://localhost:8000/team.html</loc></url>
+  <url><loc>http://localhost:8000/insights/index.html</loc></url>
+  <url><loc>http://localhost:8000/contact.html</loc></url>
+  <url><loc>http://localhost:8000/consultation.html</loc></url>
+  <url><loc>http://localhost:8000/services/virtual-cfo.html</loc></url>
+  <url><loc>http://localhost:8000/services/startup-advisory.html</loc></url>
+  <url><loc>http://localhost:8000/services/taxation.html</loc></url>
+  <url><loc>http://localhost:8000/services/audit-assurance.html</loc></url>
+  <url><loc>http://localhost:8000/services/international-bookkeeping.html</loc></url>
+  <url><loc>http://localhost:8000/services/business-incorporation.html</loc></url>
+  <url><loc>http://localhost:8000/team/vikash-kumar.html</loc></url>
+  <url><loc>http://localhost:8000/team/veer-singh.html</loc></url>
+  <url><loc>http://localhost:8000/team/kapil-arora.html</loc></url>
+  <url><loc>http://localhost:8000/insights/articles/building-a-better-month-end.html</loc></url>
+  <url><loc>http://localhost:8000/insights/articles/before-you-incorporate.html</loc></url>
+  <url><loc>http://localhost:8000/insights/articles/preparing-for-an-audit.html</loc></url>
+  <url><loc>http://localhost:8000/legal/privacy-policy.html</loc></url>
+  <url><loc>http://localhost:8000/legal/terms-of-use.html</loc></url>
+  <url><loc>http://localhost:8000/services/index.html</loc></url>
+  <url><loc>http://localhost:8000/legal/cookie-information.html</loc></url>
+</urlset>
